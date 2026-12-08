@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061126">
+  <title>午夜盃 MIDNIGHT CUP</title>
+  <style>
+    :root { color-scheme: dark; background: #061126; }
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 38%, #102747 0%, #08172f 45%, #040b1c 100%);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { display: grid; place-items: center; width: 100%; height: 100%; padding: 12px; }
+    canvas {
+      display: block;
+      width: min(1280px, calc(100vw - 24px), calc((100vh - 24px) * 1.6));
+      height: auto;
+      aspect-ratio: 8 / 5;
+      border: 1px solid rgba(111, 244, 239, .62);
+      border-radius: 12px;
+      box-shadow: 0 0 34px rgba(36, 231, 222, .2), 0 28px 90px rgba(0, 0, 0, .52);
+      background: #07142a;
+      touch-action: none;
+      outline: none;
+    }
+    canvas:focus-visible { box-shadow: 0 0 0 3px #f5ffff, 0 0 38px rgba(36, 231, 222, .34), 0 28px 90px rgba(0, 0, 0, .52); }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="game-canvas" width="1280" height="800" aria-label="午夜盃霓虹足球遊戲畫面"></canvas>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
